@@ -1,7 +1,7 @@
 New entries for [Skin
 options](https://github.com/uajqq/weewx-belchertown-new/wiki/Skin-options)
 
-The suggested placement is after `radar_marker` option:
+The suggested placement for these options is after `radar_marker`:
 
 | Name        | Default | Description                                                                                                                                            |
 |-------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------|

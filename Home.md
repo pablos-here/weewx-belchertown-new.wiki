@@ -1,6 +1,10 @@
-Affected Wiki pages:
+New entries for [Skin
+options](https://github.com/uajqq/weewx-belchertown-new/wiki/Skin-options)
 
-- [Installation-and-configuration-guide.md](https://github.com/pablos-here/weewx-belchertown-new/wiki/Installation-and-configuration-guide)
-   - Added a paragraph to item four. The link will need to be updated.
-- [Belchertown-New-skin-options.md](https://github.com/pablos-here/weewx-belchertown-new/wiki/Belchertown-New-skin-options)
-   - New page
+The suggested placement is after `radar_marker` option:
+
+| Name        | Default | Description                                                                                                                                            |
+|-------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| radar\_rain | default | This option, along with the next two, determines the unit of measurement displayed in the Spot Forecast. The available choices are mm, in, or default. |
+| radar\_temp | default | C, F or default.                                                                                                                                       |
+| radar\_wind | default | kt, m/s, km/h, mph, bft or default.                                                                                                                    |
